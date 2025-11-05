@@ -18,7 +18,8 @@ curl -X PATCH http://127.0.0.1:8000/api/products/1/ -H "Content-Type: applicatio
 curl -X DELETE http://127.0.0.1:8000/api/products/1/
 
 
-curl -X POST http://127.0.0.1:8000/api/products/ -H "Content-Type: application/json" -d '{"name":"Pencil","price":"1.99"}'
+curl -X POST http://127.0.0.1:8000/api/products/ -H "Authorization: Bearer  eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzYyMzQwOTE1LCJpYXQiOjE3NjIzMzkxMTUsImp0aSI6IjNkNmM5NWY2M2UzMzRhY2RhMjE4OTMyMmRhNjllNGNiIiwidXNlcl9pZCI6IjEifQ.G4qRjF6N78YzdtXJyO5-9ReTAlAQYtBs-NYTrd1QrFw" \
+-d '{"name":"Pencil","price":"1.99"}'
 curl -X POST http://127.0.0.1:8000/api/products/ -H "Content-Type: application/json" -d '{"name":"Notebook","price":"3.50"}'
 curl -X POST http://127.0.0.1:8000/api/products/ -H "Content-Type: application/json" -d '{"name":"Eraser","price":"0.99"}'
 curl -X POST http://127.0.0.1:8000/api/products/ -H "Content-Type: application/json" -d '{"name":"Marker","price":"2.75"}'
